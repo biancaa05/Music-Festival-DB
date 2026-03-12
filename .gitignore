@@ -1,0 +1,8 @@
+~$*.docx
+~WRL*.tmp
+
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
